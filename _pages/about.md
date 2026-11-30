@@ -17,6 +17,26 @@ If interested, please feel free to contact him: chenquan06@kuaishou.com.
 [Google Scholar Profile](https://scholar.google.com/citations?user=jFQSmp8AAAAJ&hl=en)
 
 
+Experience
+======
+
+## Kuaishou Technology
+
+**Founder and Director, Business Intelligence Generation (BIG) Center**  
+Beijing, China · May 2022 – Present
+
+- **Generative advertising.** Founded the BIG Center and led the development of systems that generate advertising videos, images, and landing pages. These systems power products including Maglev Creator, Maglev Engine, and Maglev Golden Bull. Helped develop the [Chinese industry standard for AI marketing video generation](https://www.ccsa.org.cn/standardDetail/?standardNum=T%2FCCSA%20641-2025%EF%BC%88T%2FCAAAD%20015-2024%EF%BC%89). Research from this work includes Narrative Weaver (CVPR 2026), Music Grounding (ICCV 2025), D&M (AAAI 2025), and Orthus (ICML 2025).
+- **Multimodal understanding.** Led the development of a shared product representation to connect user interactions across shopping and advertising. The team also built systems to identify products in livestreams, extract short clips, and represent short videos as structured documents. Representative work includes COPE and RICE (ICCV 2023).
+- **Generative recommendation.** Led the development of LEARN (AAAI 2025, oral), which adapts knowledge from large language models for recommendation, and GR4AD, a generative recommendation architecture for large-scale advertising. GR4AD received the Kuaishou Commercialization Division’s Lhotse Award.
+
+## Alibaba Group
+
+**Senior Staff Algorithm Engineer, Alimama Display Advertising**  
+Beijing, China · January 2015 – May 2022
+
+- **Creative generation and optimization.** Designed and deployed a system that combined visual understanding with design rules to generate display ads and optimize their delivery. It served hundreds of placements across Alimama, Taobao, Ele.me, AliExpress, and user acquisition campaigns.
+- **Computer vision.** Developed Semantic Human Matting (ACM Multimedia 2018), an end-to-end method for separating people from image backgrounds. Led the large-scale deployment of CNN–LSTM–CTC models for text detection and recognition. The system placed first in end-to-end text recognition at the ICDAR competition.
+
 Selected Publications
 ======
 
