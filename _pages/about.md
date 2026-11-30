@@ -37,6 +37,14 @@ Beijing, China · January 2015 – May 2022
 - **Creative generation and optimization.** Designed and deployed a system that combined visual understanding with design rules to generate display ads and optimize their delivery. It served hundreds of placements across Alimama, Taobao, Ele.me, AliExpress, and user acquisition campaigns.
 - **Computer vision.** Developed Semantic Human Matting (ACM Multimedia 2018), an end-to-end method for separating people from image backgrounds. Led the large-scale deployment of CNN–LSTM–CTC models for text detection and recognition. The system placed first in end-to-end text recognition at the ICDAR competition.
 
+Education
+======
+
+**Beihang University**, Beijing, China
+
+- **2012–2015** · Master’s degree in Pattern Recognition and Intelligent Systems
+- **2008–2012** · B.S. in Control Science and Engineering
+
 Selected Publications
 ======
 
