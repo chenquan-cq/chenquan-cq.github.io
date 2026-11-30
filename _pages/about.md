@@ -6,15 +6,34 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Quan Chen is the Director of the Business Intelligence Generation (BIG) center at Kuaishou Technology.
-Before that, he was a Senior Staff Algorithm Engineer at Alibaba Group.
+Quan Chen is the Director of the Business Intelligence Generation Center at Kuaishou Technology. He previously served as a Senior Staff Algorithm Engineer at Alibaba Group. He earned his bachelor’s and master’s degrees from Beihang University in 2012 and 2015, respectively.
 He currently focuses on the research and development of AI technologies and their applications in internet advertising, including AIGC, Ads Agent, and Large Recommendation Models.
-He has published dozens of top-tier international conference papers in his research area, such as CVPR, ICCV, ECCV, ICML, ICLR, AAAI, ACM MM, and EMNLP.
+He has published dozens of top-tier international conference papers in his research area, such as CVPR, ICCV, ECCV, ICML, ICLR, AAAI, KDD, ACM MM, and EMNLP.
 
 He is hiring both full-time employees and interns.
 If interested, please feel free to contact him: chenquan06@kuaishou.com.
 
 [Google Scholar Profile](https://scholar.google.com/citations?user=jFQSmp8AAAAJ&hl=en)
+
+
+Experience
+======
+
+## Kuaishou Technology
+
+**Director, Business Intelligence Generation Center**  
+Beijing, China · 2022 – Present
+
+- **MultiModal Generation.** Built the AIGC technology ecosystem and business from the ground up, rapidly scaling AIGC products across Kuaishou’s advertising scenarios. Drove the formulation of the AI marketing video generation standard (T/CCSA 641-2025) at the China Communications Standards Association.
+- **Generative recommendation.** Led the development of LEARN (AAAI 2025), which adapts knowledge from large language models for recommendation, GR4AD (KDD 2026), a generative recommendation architecture for large-scale advertising, And RaG (KDD 2027), the first system to unify personalized video generation and recommendation at industrial scale.
+
+## Alibaba Group
+
+**Senior Staff Algorithm Engineer, Alimama Display Advertising**  
+Beijing, China · 2015 – 2022
+
+- **Creative generation and optimization.** Designed and deployed a system that combined visual understanding with design rules to generate display ads and optimize their delivery. It served hundreds of placements across Alimama, Taobao, Ele.me, AliExpress, and user acquisition campaigns.
+- **Computer vision.** Developed Semantic Human Matting, the first end-to-end method for separating people from image backgrounds. Led the first large-scale deployment of CNN–LSTM–CTC models for text detection and recognition. The system placed first in end-to-end text recognition at the ICDAR competition.
 
 
 Selected Publications
