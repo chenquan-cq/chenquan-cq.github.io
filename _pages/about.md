@@ -17,7 +17,7 @@ If interested, please feel free to contact him: chenquan06@kuaishou.com.
 [Google Scholar Profile](https://scholar.google.com/citations?user=jFQSmp8AAAAJ&hl=en)
 
 
-Selected Publibcations
+Selected Publications
 ======
 
 2027
