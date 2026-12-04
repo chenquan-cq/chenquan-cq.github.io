@@ -51,6 +51,15 @@ Selected Publications
 > [arXiv](https://arxiv.org/abs/2606.25496)
 
 
+> **Branch2Skill: Efficient Skill Evolution Through Reasoning Trees**
+>
+> Yanwei Ren, Haotian Zhang, Likang Xiao, Jiaxing Huang, Jiayan Qiu, Baosheng Yu, **Quan Chen**, Liu Liu
+>
+> Association for the Advancement of Artificial Intelligence (AAAI), 2027
+>
+> [arXiv](https://arxiv.org/abs/2608.08677)
+
+
 2026
 ==
 
